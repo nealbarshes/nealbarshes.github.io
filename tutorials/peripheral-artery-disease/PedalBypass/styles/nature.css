@@ -72,3 +72,18 @@ table { width: 100%; border-collapse: collapse; } th,td { padding: 0.6rem; borde
 .figure-eight-images { grid-template-columns: 1.333333fr 0.75fr 1.332198fr; }
 
 .figure-seven-images { grid-template-columns: 1.625fr 1.654804fr; }
+
+/* Shared metadata, license and responsive panel layout. */
+.print-download p + p { margin-top: .5rem; }
+.chapter-license img { display: inline-block; width: 1em; height: 1em; vertical-align: -.12em; margin-right: .2em; }
+.panel-row { display: grid; gap: 3mm; align-items: start; }
+.panel { min-width: 0; }
+.panel img { display: block; max-width: 100%; width: 100%; height: auto; border: .5pt solid black; }
+.panel-label { font-family: "Source Sans 3",sans-serif; font-weight: bold; }
+.table-scroll { overflow-x:auto; margin:2rem 0; }
+.table-scroll table { min-width:700px; font-size:.8rem; }
+.table-scroll th { background:#e6e6e6; }
+.table-scroll td { vertical-align:top; text-align:justify; }
+.table-scroll td ul { padding-left:1em; margin:0; }
+.abbreviations-box { background:#f2f2f2; border:.4pt solid #929292; padding:.8rem; margin:1.5rem 0; }
+@media screen and (max-width:600px) { #fig-3 .panel-row, #fig-4 .panel-row {grid-template-columns:1fr !important;} }
