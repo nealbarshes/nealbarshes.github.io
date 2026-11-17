@@ -89,9 +89,3 @@ table { width: 100%; border-collapse: collapse; } th,td { padding: 0.6rem; borde
   #fig-3, #fig-4 { break-inside: auto; }
   #fig-3 .panel, #fig-4 .panel { min-width: 0; break-inside: avoid; }
 }
-
-/* Comparison table: shaded header and consistent, justified bullet lists. */
-.table-scroll th { background: #e6e6e6; color: #111; }
-.table-scroll td { vertical-align: top; text-align: justify; }
-.table-scroll td ul { margin: 0; padding-left: 1em; list-style-type: disc; }
-.table-scroll td li { margin: 0 0 0.4em; }
