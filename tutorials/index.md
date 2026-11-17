@@ -35,6 +35,7 @@ Limb salvage typically consists of these three components:
         <li><a href="/tutorials/peripheral-artery-disease/">Identify peripheral artery disease (PAD)</a>.</li>
         <li>Perform <a href="/tutorials/peripheral-artery-disease/endovascular-interventions/">endovascular intervention</a>.</li>
         <li>Perform <a href="/tutorials/peripheral-artery-disease/surgical-bypass/">surgical bypass</a>, including:</li>
+        <li><a href="/tutorials/peripheral-artery-disease/femoropopliteal-bypass/">femoropopliteal bypass using prosthetic or vein</a>;</li>
         <li><a href="/tutorials/peripheral-artery-disease/distal-vein-patches/">prosthetic bypass using a distal vein patch or cuff</a>; or</li>
         <li><a href="/tutorials/peripheral-artery-disease/PedalBypass/">pedal bypass</a>.</li>
       </ol>
@@ -47,7 +48,7 @@ Limb salvage typically consists of these three components:
     </figure>
     <div class="tutorial-topic__content">
       <h3>Wound healing and reconstruction</h3>
-      <ol start="8">
+      <ol start="9">
         <li>Ensure <a href="/tutorials/foot-healing/">wound healing / foot reconstruction</a> to restore an intact epithelial surface.</li>
       </ol>
     </div>

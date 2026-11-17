@@ -9,6 +9,7 @@ classes: wide tutorial-tech
 
 ## Surgical techniques
 
+- [Femoropopliteal bypass using prosthetic or vein](/tutorials/peripheral-artery-disease/femoropopliteal-bypass/)
 - [Prosthetic bypass using a distal vein patch or cuff](/tutorials/peripheral-artery-disease/distal-vein-patches/)
 - [Pedal bypass](/tutorials/peripheral-artery-disease/PedalBypass/)
 
