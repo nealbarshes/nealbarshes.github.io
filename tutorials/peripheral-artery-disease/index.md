@@ -9,7 +9,7 @@ classes: wide tutorial-tech
 
 ## Why is it <i>critical</i> to identify peripheral artery disease (PAD) in patients with foot ulcers?
 
-Among patients foot ulcer or foot gangrene, 1-year rates of leg amputation are [50-60% (see review)](/assets/documents/articles/barshes-pad-identificationstrategies.pdf) if peripheral artery disease (PAD) is <i>untreated</i> or <i>unrecognized</i>. In contrast, 1-year leg amputation rates <i>following revascularization</i> are [90%](/assets/documents/articles/barshes-pad-identificationstrategies.pdf). 
+Among patients foot ulcer or foot gangrene, 1-year rates of leg amputation are [50-60% (see review)](/assets/documents/articles/barshes-pad-identificationstrategies.pdf) if peripheral artery disease (PAD) is <i>untreated</i> or <i>unrecognized</i>. In contrast, 1-year leg amputation rates <i>following revascularization</i> are [10-15%](/assets/documents/articles/barshes-pad-identificationstrategies.pdf). 
 
 Thus, the <b>identification and treatment of PAD</b> in patients with foot ulcers may be the <b>single most influential factor in amputation prevention</b>. Revascularization is [cost-effective](/assets/documents/articles/barshes-bypassleg-movieanalysis.pdf) and may even provide [cost-savings in frail, elderly patients](/assets/documents/articles/barshes-bypassleg-marginalpatients.pdf).
 
