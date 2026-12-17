@@ -33,6 +33,7 @@ This strategy has a <b><u>92%</u> sensitivity</b>  (i.e. misses the diagnosis of
 
 In addition, <b>consider angiography without need for non-invasive testing if any of the following specific situations are present:</b>
 
+
 | finding |
 |---|
 | foot ulcer in area supplied by single angiosome: **heel**, dorsal foot  |
@@ -40,7 +41,8 @@ In addition, <b>consider angiography without need for non-invasive testing if an
 | ulcer size >3cm |
 | infection requiring >3cm incision for drainage  |
 | ulcers in multiple locations/angiosomes  |
----
+
+
 ### An acceptable diagnostic alternative
 Non-invasive testing for **all patients**.
 1. **Angiogram** to investigate abnormal results = <b><u>83%</u> sensitivity</b> (i.e. misses the diagnosis of PAD in about <u>one out of every six patients</u> with PAD.
