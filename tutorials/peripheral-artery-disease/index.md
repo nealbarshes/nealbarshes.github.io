@@ -37,7 +37,7 @@ In addition, <b>consider angiography without need for non-invasive testing if an
 | finding |
 |---|
 | foot ulcer in area supplied by single angiosome: **heel**, dorsal foot  |
-| anticipated Lisfranc amputation, rotational flap, or free flap reconstruction  |
+| anticipated transmetatarsal amputation, Lisfranc amputation, rotational flap, or free flap reconstruction  |
 | ulcer size >3cm |
 | infection requiring >3cm incision for drainage  |
 | ulcers in multiple locations/angiosomes  |
